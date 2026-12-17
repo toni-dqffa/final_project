@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Roti Bakar Srikaya",
+    "category": "Camilan Manis",
+    "price": 25000,
+    "rating": 4.8,
+    "color": "#D4A373",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&auto=format&fit=crop&q=80",
+    "description": "Roti panggang empuk dengan selai srikaya khas nusantara yang manis dan harum."
+  },
+  {
+    "id": 2,
+    "name": "Pisang Goreng Keju",
+    "category": "Gorengan",
+    "price": 22000,
+    "rating": 4.7,
+    "color": "#E9C46A",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600&auto=format&fit=crop&q=80",
+    "description": "Pisang kepok manis digoreng renyah bertabur keju melimpah dan susu kental manis."
+  },
+  {
+    "id": 3,
+    "name": "Singkong Keju",
+    "category": "Camilan Gurih",
+    "price": 20000,
+    "rating": 4.6,
+    "color": "#F4A261",
+    "image": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=600&auto=format&fit=crop&q=80",
+    "description": "Singkong empuk merekah gurih dengan taburan keju cheddar parut."
+  },
+  {
+    "id": 4,
+    "name": "Pastel Spesial",
+    "category": "Gorengan",
+    "price": 18000,
+    "rating": 4.5,
+    "color": "#E76F51",
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&auto=format&fit=crop&q=80",
+    "description": "Pastel renyah isi bihun, sayuran segar, dan telur rebus dengan saus cabai."
+  }
+]
