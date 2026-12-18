@@ -26,7 +26,7 @@
    - 1.1 Latar Belakang
    - 1.2 Tujuan
    - 1.3 Manfaat
-   - 1.4 Ruang Lingkup
+   - 1.4 Ruang Lingkup *(Termasuk Keterangan Tanpa Profil)*
 5. **BAB 2 - TEKNOLOGI YANG DIPAKAI**
    - 2.1 Framework & Bahasa Pemrograman
    - 2.2 Arsitektur & State Management
@@ -48,6 +48,7 @@
      - 4.2.8 Seksi Ulasan Pembeli (Review System)
      - 4.2.9 Halaman Lokasi Kedai Kopi (LocationPage)
      - 4.2.10 Halaman Tentang Aplikasi (AboutPage)
+     - 4.2.11 Keterangan Khusus: Desain Pemesanan Tanpa Profil (*Guest Checkout*)
 8. **BAB 5 - PENUTUP**
    - 5.1 Kesimpulan
    - 5.2 Saran
@@ -104,6 +105,9 @@ Aplikasi **Kopi Nusantara** mencakup fitur-fitur utama sebagai berikut:
 - **Menu Favorit Saya & Ulasan Pembeli**: Bookmark menu favorit dan sistem ulasan pembeli.
 - **Daftar Lokasi Kedai**: Informasi cabang resmi kedai kopi terdekat.
 
+> 📌 **KETERANGAN KHUSUS MENGENAI PROFIL PENGGUNA**:  
+> Aplikasi **Kopi Nusantara** dirancang khusus sebagai platform pemesanan instan (*Instant Ordering App*) yang mengutamakan kemudahan transaksi tanpa hambatan pendaftaran (*Zero-Friction Guest Checkout*). Oleh karena itu, aplikasi ini secara sengaja **TIDAK menyediakan halaman Profil / Login / Register**. Pengguna tidak diwajibkan mendaftar akun terlebih dahulu, melainkan cukup memasukkan **Nama Pemesan** secara fleksibel saat melakukan checkout di Halaman Keranjang (`CartPage`). Konsep ini dipilih agar pelanggan dapat memesan kopi dengan sangat cepat, ringkas, dan efisien tanpa perlu melewati alur registrasi yang rumit.
+
 ---
 
 # BAB 2 - TEKNOLOGI YANG DIPAKAI
@@ -139,7 +143,7 @@ Sistem aplikasi **Kopi Nusantara** memfasilitasi pengguna dalam melakukan aktivi
 3. Memilih paket promo hemat berdiskon.
 4. Menampilkan detail produk (asal daerah, tingkat sangrai, catatan rasa, cara seduh, ulasan pembeli).
 5. Menambahkan produk ke keranjang belanja dengan memilih kustomisasi (suhu, gula, kuantitas).
-6. Mengisi nama pemesan, memilih tipe pesanan (*Dine In* + No. Meja / *Takeaway*), dan memilih metode pembayaran (QRIS / Tunai / Transfer).
+6. Mengisi nama pemesan (tanpa login/profil), memilih tipe pesanan (*Dine In* + No. Meja / *Takeaway*), dan memilih metode pembayaran (QRIS / Tunai / Transfer).
 7. Melakukan konfirmasi pembayaran dan menerima Struk Nota Thermal Digital.
 8. Menandai menu favorit dan mengakses halaman **Favorit Saya**.
 9. Menulis ulasan baru untuk produk yang dipesan.
@@ -150,7 +154,7 @@ Sistem aplikasi **Kopi Nusantara** memfasilitasi pengguna dalam melakukan aktivi
 
 ```mermaid
 flowchart TD
-    A[Buka Aplikasi Kopi Nusantara] --> B[RootPage: Load Dataset JSON via Future.wait]
+    A[Buka Aplikasi Kopi Nusantara - Tanpa Login/Profil] --> B[RootPage: Load Dataset JSON via Future.wait]
     B --> C{Pilih Navigasi Tab}
     
     C -->|Tab 1: Beranda| D[Home Page]
@@ -168,7 +172,7 @@ flowchart TD
     K --> L[Muncul SnackBar Notifikasi 'LIHAT']
 
     L -->|Klik Keranjang / FloatingActionButton| M[Cart Page]
-    M --> N[Input Nama Pemesan & Tipe Pesanan: Dine In / Takeaway]
+    M --> N[Input Nama Pemesan Instan & Tipe Pesanan: Dine In / Takeaway]
     N --> O[Pilih Metode Bayar: QRIS / Tunai / Transfer]
     O --> P{Apakah Metode QRIS?}
 
@@ -188,7 +192,7 @@ flowchart TD
 # BAB 4 - HASIL & PEMBAHASAN
 
 ### 4.1 Link Repository GitHub Proyek
-- **Link Repository GitHub**: `https://github.com/ToniAbiyuDaffa/KopiNusantara_MobileApp` *(Contoh Tautan Repository Project)*
+- **Link Repository GitHub**: `https://github.com/toni-dqffa/final_project`
 
 ---
 
@@ -314,17 +318,25 @@ flowchart TD
 
 ---
 
+#### 4.2.11 Keterangan Khusus: Desain Pemesanan Tanpa Profil (*Guest Checkout*)
+1. **Nama Keterangan**: Konsep Pemesanan Instan Tanpa Fitur Profil/Login
+2. **Penjelasan Akademik**:  
+   Aplikasi **Kopi Nusantara** memfokuskan pengalaman pengguna pada **kecepatan pemesanan (*Speed & Frictionless Ordering*)**. Berbeda dengan aplikasi e-commerce umum yang mewajibkan pendaftaran akun dan profil pengguna, aplikasi ini mengusung pendekatan **Guest Checkout**. Nama pemesan diinput secara fleksibel saat checkout di Halaman Keranjang (`CartPage`) tanpa memerlukan otentikasi login/register. Hal ini memangkas langkah pemesanan dari 5 tahapan menjadi 2 tahapan saja, sehingga sangat ideal untuk operasional pemesanan kopi cepat di lokasi kedai.
+
+---
+
 # BAB 5 - PENUTUP
 
 ### 5.1 Kesimpulan
 Berdasarkan hasil perancangan, implementasi, dan pengujian yang telah dilakukan, dapat disimpulkan bahwa:
 1. Aplikasi **Kopi Nusantara** telah berhasil dibangun menggunakan framework Flutter dan bahasa Dart sesuai dengan seluruh spesifikasi tugas akhir / UAS Mobile Programming.
 2. Seluruh fitur utama (katalog biji kopi, camilan, instant order, paket hemat promo, kustomisasi suhu/gula, keranjang belanja, tipe pesanan Dine In/Takeaway, pembayaran QRIS/Cash/Transfer, struk nota thermal digital, riwayat pesanan, menu favorit, ulasan pembeli, dan lokasi kedai) telah berfungsi dengan baik 100%.
-3. Pengujian *static analysis* (`flutter analyze`) dan unit testing (`flutter test`) menunjukkan hasil **100% PASS** tanpa kesalahan sintaks maupun kegagalan *smoke test*.
+3. Pendekatan pemesanan instan tanpa halaman profil terbukti mempermudah alur transaksi pengguna.
+4. Pengujian *static analysis* (`flutter analyze`) dan unit testing (`flutter test`) menunjukkan hasil **100% PASS** tanpa kesalahan sintaks maupun kegagalan *smoke test*.
 
 ### 5.2 Saran
 Untuk pengembangan aplikasi **Kopi Nusantara** lebih lanjut di masa mendatang, disarankan beberapa peningkatan sebagai berikut:
-1. **Integrasi Backend API & Database**: Menghubungkan aplikasi dengan backend *Realtime Database* (seperti Firebase Cloud Firestore atau RESTful API Laravel/Node.js) untuk otentikasi pengguna dan persistensi data permanen.
+1. **Integrasi Backend API & Database**: Menghubungkan aplikasi dengan backend *Realtime Database* (seperti Firebase Cloud Firestore atau RESTful API Laravel/Node.js) jika ingin menambahkan fitur modul Akun Profil pengguna di masa depan.
 2. **Payment Gateway Integration**: Mengintegrasikan layanan *Payment Gateway* resmi (seperti Midtrans atau Xendit) untuk pemrosesan transaksi otomatis secara *real-time*.
 3. **Push Notification Service**: Menambahkan fitur notifikasi *push* (Firebase Cloud Messaging) untuk menginformasikan status pembuatan kopi oleh barista kepada pelanggan secara *real-time*.
 
