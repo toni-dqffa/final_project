@@ -9,11 +9,12 @@
 **Mata Kuliah**: Praktikum Mobile Programming  
 **Dosen / Asisten Laboratorium**: Dosen Pengampu & Asisten Praktikum Mobile Programming  
 
-**Disusun Oleh**:
-- **Nama**: Toni Abiyu Daffa  
-- **NIM**: 240605110163  
-- **Kelas**: Mobile Programming Praktikum E  
-- **Program Studi**: Teknik Informatika / Ilmu Komputer  
+**Disusun Oleh Tim Kopi Nusantara**:
+1. **Toni Abiyu Daffa** (NIM: 240605110163) — **Ketua Tim / Lead Developer**
+2. **Mochammad Rafie Rasydan Al Rifqi** — **UI/UX Designer & Co-Developer**
+
+**Kelas**: Mobile Programming Praktikum E  
+**Program Studi**: Teknik Informatika / Ilmu Komputer  
 
 ---
 
@@ -35,8 +36,9 @@
 6. **BAB 3 - PERANCANGAN**
    - 3.1 Use Case / Alur Pengguna
    - 3.2 Diagram Flowchart Aplikasi
+   - 3.3 Pembagian Peran & Kontribusi Anggota Tim
 7. **BAB 4 - HASIL & PEMBAHASAN**
-   - 4.1 Link Repository GitHub Proyek
+   - 4.1 Link Repository GitHub & Deliverables Proyek
    - 4.2 Pembahasan Per Fitur Aplikasi
      - 4.2.1 Halaman Beranda (Home / Dashboard)
      - 4.2.2 Halaman Jelajah & Pencarian Menu (ListPage)
@@ -187,12 +189,21 @@ flowchart TD
     V --> W[Kembali ke Beranda]
 ```
 
+### 3.3 Pembagian Peran & Kontribusi Anggota Tim
+
+| Anggota Tim | Peran / Jabatan | Kontribusi & Modul yang Dikerjakan |
+| :--- | :--- | :--- |
+| **Toni Abiyu Daffa** (NIM: 240605110163) | **Ketua Tim / Lead Developer** | Mengembangkan arsitektur state management (`CartService`, `FavoriteService`, `OrderHistoryService`, `ReviewService`), alur transaksi checkout, modal QRIS, pencetakan Struk Thermal (`ReceiptDialog`), pengujian unit test (`flutter test` 100% PASS), dan perekaman video demo UAS mandiri. |
+| **Mochammad Rafie Rasydan Al Rifqi** | **UI/UX Designer & Co-Developer** | Merancang skema warna Material 3 Deep Forest Green, tata letak halaman beranda (`HomePage`), jelajah (`ListPage`), detail produk (`DetailPage`), dan lokasi kedai kopi (`LocationPage`). |
+
 ---
 
 # BAB 4 - HASIL & PEMBAHASAN
 
-### 4.1 Link Repository GitHub Proyek
-- **Link Repository GitHub**: `https://github.com/toni-dqffa/final_project`
+### 4.1 Link Repository GitHub & Deliverables Proyek
+- **Link Repository GitHub (Publik)**: [https://github.com/toni-dqffa/final_project](https://github.com/toni-dqffa/final_project)
+- **Link Video Demo UAS (Toni Abiyu Daffa)**: [https://drive.google.com/file/d/1eJibJQnjzw3EG9fb7twyV2XcD4su873r/view?usp=drive_link](https://drive.google.com/file/d/1eJibJQnjzw3EG9fb7twyV2XcD4su873r/view?usp=drive_link)
+- **Link Folder Daring (Google Drive)**: [https://drive.google.com/file/d/1T5y6R1lbG_NQFad1nzVU-2ExE5xZ6pe0/view?usp=sharing](https://drive.google.com/file/d/1T5y6R1lbG_NQFad1nzVU-2ExE5xZ6pe0/view?usp=sharing)
 
 ---
 
@@ -311,7 +322,7 @@ flowchart TD
 2. **Screenshot**:  
    ![Gambar 4.12 Halaman Tentang](https://via.placeholder.com/400x800.png?text=AboutPage)
 3. **Penjelasan**:  
-   Menampilkan deskripsi singkat mengenai aplikasi **Kopi Nusantara**, identitas lengkap pengembang (Nama: Toni Abiyu Daffa, NIM: 240605110163, Kelas: Mobile Programming Praktikum E), serta link navigasi ke Lokasi Kedai Kopi.
+   Menampilkan deskripsi singkat mengenai aplikasi **Kopi Nusantara**, identitas lengkap pengembang (**Toni Abiyu Daffa - NIM: 240605110163** & **Mochammad Rafie Rasydan Al Rifqi**), serta link navigasi ke Lokasi Kedai Kopi.
 4. **Kendala & Solusi**:  
    - *Kendala*: Tampilan tentang aplikasi awal terasa kaku.
    - *Solusi*: Menggunakan kartu Material 3 dengan gradien warna *Forest Green*.
@@ -329,9 +340,9 @@ flowchart TD
 
 ### 5.1 Kesimpulan
 Berdasarkan hasil perancangan, implementasi, dan pengujian yang telah dilakukan, dapat disimpulkan bahwa:
-1. Aplikasi **Kopi Nusantara** telah berhasil dibangun menggunakan framework Flutter dan bahasa Dart sesuai dengan seluruh spesifikasi tugas akhir / UAS Mobile Programming.
+1. Aplikasi **Kopi Nusantara** telah berhasil dibangun menggunakan framework Flutter dan bahasa Dart sesuai dengan seluruh spesifikasi tugas akhir / UAS Mobile Programming dan panduan resmi pengumpulan tugas.
 2. Seluruh fitur utama (katalog biji kopi, camilan, instant order, paket hemat promo, kustomisasi suhu/gula, keranjang belanja, tipe pesanan Dine In/Takeaway, pembayaran QRIS/Cash/Transfer, struk nota thermal digital, riwayat pesanan, menu favorit, ulasan pembeli, dan lokasi kedai) telah berfungsi dengan baik 100%.
-3. Pendekatan pemesanan instan tanpa halaman profil terbukti mempermudah alur transaksi pengguna.
+3. Pembagian peran dan kontribusi tim berjalan secara efektif antara Lead Developer (Toni Abiyu Daffa) dan UI/UX Designer (Mochammad Rafie Rasydan Al Rifqi).
 4. Pengujian *static analysis* (`flutter analyze`) dan unit testing (`flutter test`) menunjukkan hasil **100% PASS** tanpa kesalahan sintaks maupun kegagalan *smoke test*.
 
 ### 5.2 Saran
